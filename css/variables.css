@@ -1,0 +1,9 @@
+/* Paleta da Dra. Giovanna: rosé e dourado do consultório */
+:root {
+  --brand: #a8665a; --brand-strong: #8d5449; --brand-deep: #6c4038; --gold: #f6e3c9; --accent: #c9a46a; --wine: #3f2520; --wine-deep: #2c1916;
+  --bg-1: #fdf9f8; --bg-2: #f9efec; --bg-3: #f1dfd9; --bg-4: #8d5449; --bg-5: #74463d; --bg-6: #6c4038; --bg-7: #4a2c26;
+  --text: #2c1f1c; --text-muted: #5f4e4a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f0dcd6; --line: #f1e5e1;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
